@@ -64,9 +64,10 @@ Notes:
 * To reproduce the extractions, download the sources to the (git-ignored) folder `downloads/` and run the scripts in [scripts](scripts) (`pip install -r scripts/requirements.txt`).
 
 ## Other related overviews and forums
-* Milieucentraal
-  * [P1: overview of realtime energy managers](https://www.milieucentraal.nl/energie-besparen/inzicht-in-je-energierekening/overzicht-energieverbruiksmanagers/#realtime-verbruik)
-  * [P4: overview of delayed feedback energy managers](https://www.milieucentraal.nl/energie-besparen/inzicht-in-je-energierekening/overzicht-energieverbruiksmanagers/#vertraagde-feedback)
+* Milieu Centraal
+  * [P1: overview of realtime energy managers](https://web.archive.org/web/20241212211434/https://www.milieucentraal.nl/energie-besparen/inzicht-in-je-energierekening/overzicht-energieverbruiksmanagers/#realtime-verbruik) (Internet Archive, 12-12-2024)
+  * [P4: overview of delayed feedback energy managers](https://web.archive.org/web/20241212211434/https://www.milieucentraal.nl/energie-besparen/inzicht-in-je-energierekening/overzicht-energieverbruiksmanagers/#vertraagde-feedback) (Internet Archive, 12-12-2024)
+  * Milieu Centraal no longer publishes this product overview: the old URL now redirects to a general [information page on energy managers](https://www.milieucentraal.nl/energie-besparen/inzicht-in-je-energierekening/energieverbruiksmanagers/); the snapshot above is the most recent copy of the overview in the Internet Archive.
 * Smart meter manuals
   * [Netbeheer Nederland](https://www.netbeheernederland.nl/veelgestelde-vragen)
   * [Enexis](https://www.enexis.nl/meter/handleiding-slimme-meter)
