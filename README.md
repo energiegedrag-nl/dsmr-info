@@ -120,7 +120,11 @@ If the text below the largest barcode starts with an E, then the following 4 dig
 
 ## License
 
-This data is made available under the [CC BY 4.0](./LICENSE.md) by the [Research group Energy Transition, Windesheim University of Applied Sciences](https://windesheim.nl/energietransitie) 
+Copyright © 2026 Henri ter Hofte. This data is made available under [CC BY 4.0](./LICENSE.md).
+
+This repository is a fork of [energietransitie/dsmr-info](https://github.com/energietransitie/dsmr-info). The earlier versions, up to and including commit [a2bf27a](https://github.com/energietransitie/dsmr-info/commit/a2bf27a) (2023-2025), were made available under [CC BY 4.0](./LICENSE.md) by the [Research group Energy Transition, Windesheim University of Applied Sciences](https://windesheim.nl/energietransitie).
+
+Copies of third-party sources in [archive](archive) are not covered by this licence; they remain subject to the terms of their publishers (see [sources.csv](sources.csv)).
 
 ## Credits
 
@@ -128,7 +132,8 @@ Author:
 
 * Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte)
 
- 
+The earlier versions of this repository were developed by the [Research group Energy Transition, Windesheim University of Applied Sciences](https://windesheim.nl/energietransitie) and published at [energietransitie/dsmr-info](https://github.com/energietransitie/dsmr-info); this fork builds on that work.
+
 I gratefully acknowlegde the efforts of the authors of the following smart meter resources:
 
 * [Netbeheer Nederland dossier slimme meter: documenten ](https://web.archive.org/web/20231118174245/https://www.netbeheernederland.nl/dossiers/slimme-meter-15/documenten)
