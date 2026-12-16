@@ -49,7 +49,7 @@ DSMR 6.0.0 is a *werkversie* (working draft): its foreword states that the stand
 
 ## Smart Electricity Meters
 
-[dsmr-e-meters.csv](dsmr-e-meters.csv) contains a table with an overview of all smart electricity meters deployed in the Netherlands complying various DSMR versions. The columns `Rejected` and `DSO (yr of removal)` summarise all editions of the rejection lists below; `Population checked`, `Yr start` and `Yr end` are, where they were not yet known, filled from the population decisions below.
+[dsmr-e-meters.csv](dsmr-e-meters.csv) contains a table with an overview of all smart electricity meters deployed in the Netherlands complying various DSMR versions. The columns `Rejected` and `DSO (yr of removal)` summarise all editions of the rejection lists below; `Population checked` is, where it was not yet known, filled from the population decisions below; `Yr start` and `Yr end` cover at least the full range of build years of all populations checked in those decisions (existing values are only widened, never narrowed).
 
 Two tables provide the details, one row per source entry, for meter codes in [dsmr-e-meters.csv](dsmr-e-meters.csv):
 
