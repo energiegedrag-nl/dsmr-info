@@ -54,7 +54,7 @@ DSMR 6.0.0 is a *werkversie* (working draft): its foreword states that the stand
 Two tables provide the details, one row per source entry, for meter codes in [dsmr-e-meters.csv](dsmr-e-meters.csv):
 
 * [dsmr-e-meters-rejected.csv](dsmr-e-meters-rejected.csv): rejected meters (*afgekeurde meters*) per grid operator or metering company, build year, rejection year and removal year, from all editions of the RDI overview we could find (2020-07-20 up to 2026-06-10). The RDI list only contains meters that are still installed, so older entries disappear from newer editions; this table keeps them.
-* [dsmr-e-meters-populations.csv](dsmr-e-meters-populations.csv): results of the yearly statistical sample checks of meter populations (*populatiebesluit*), control years 2017-2024: population id, build years, population size and result (*Goedgekeurd*, *Afgekeurd adm*, ...), plus the populations that grid operators decided to remove (*landelijk / gedeeltelijk te saneren*).
+* [dsmr-e-meters-populations.csv](dsmr-e-meters-populations.csv): results of the yearly statistical sample checks of meter populations (*populatiebesluit*), control years 2017-2025: population id, build years, population size and result (*Goedgekeurd*, *Afgekeurd adm*, ...), plus the populations that grid operators decided to remove (*landelijk / gedeeltelijk te saneren*).
 
 Notes:
 * The `DSMRVersie` column of the meter code register in [issue #3](https://github.com/energietransitie/dsmr-info/issues/3) lists `DSMR 2.2` for several Iskra, Kamstrup and Landis+Gyr meters; P1 telegrams of KA6P and KA6U show DSMR 3.0 (see [issue #1](https://github.com/energietransitie/dsmr-info/issues/1)), so we do not use that column for the P1 DSMR version.
@@ -65,7 +65,7 @@ Notes:
 [sources.csv](sources.csv) is a manifest of the sources used to compile the tables: publisher, edition, URL, archive URL, date retrieved and SHA-256 hash.
 
 * We do *not* store copies of sources in this repository, except when the publisher removes earlier versions. The RDI replaces its overview of rejected meters every year under a new URL and the old URLs return 404; we therefore keep copies of all editions we found in [archive/rdi](archive/rdi).
-* The population decisions are contractor reports (DNV, Kiwa) with an *all rights reserved* notice, published by Netbeheer Nederland; we only link to them and extract facts. The [population decision for control year 2025](https://www.netbeheernederland.nl/sites/default/files/2026-05/populatiebesluit_kwh_2025_-_final_-_20260320.pdf) (final version 20-03-2026) could not be found on 31-10-2026, but was found on 16-12-2026; it has not yet been parsed into [dsmr-e-meters-populations.csv](dsmr-e-meters-populations.csv).
+* The population decisions are contractor reports (DNV, Kiwa) with an *all rights reserved* notice, published by Netbeheer Nederland; we only link to them and extract facts. The [population decision for control year 2025](https://www.netbeheernederland.nl/sites/default/files/2026-05/populatiebesluit_kwh_2025_-_final_-_20260320.pdf) (final version 20-03-2026) could not be found on 31-10-2026; it was found on 16-12-2026 and has been added to [dsmr-e-meters-populations.csv](dsmr-e-meters-populations.csv).
 * To reproduce the extractions, download the sources to the (git-ignored) folder `downloads/` and run the scripts in [scripts](scripts) (`pip install -r scripts/requirements.txt`).
 
 ## Other related overviews and forums
@@ -100,12 +100,11 @@ Ready:
 * specifications for the P1 port;
 * comprehensive details on over 100 DSMR-standard compliant smart meters in the Netherlands;
 * information on the measurement frequency of DSMR5 meters, distinguishing between second-by-second and 10-second interval measurements;
-* rejected smart meters per grid operator (RDI, 2020-2026) and results of the yearly sample checks of smart meter populations (2017-2024);
+* rejected smart meters per grid operator (RDI, 2020-2026) and results of the yearly sample checks of smart meter populations (2017-2025);
 * public information on DSMR6 and the X1 customer interface, including the gateway's ICT specifications.
 
 To-do:
 
-* parse the population decision for control year 2025;
 * follow new versions of the X1 Companion Standard and the X1 API specification;
 * [get information about a few meters for which we currently only know brand and meter code, nothing more](https://gathering.tweakers.net/forum/list_message/77112824#77112824).  
 
