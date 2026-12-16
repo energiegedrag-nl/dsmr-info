@@ -5,6 +5,7 @@ Technical information about smart meters in the Netherlands (in Dutch: [slimme m
 ## Table of contents  <!-- omit in toc -->
 - [General info](#general-info)
 - [DSMR versions: standards](#dsmr-versions-standards)
+- [DSMR6 and X1](#dsmr6-and-x1)
 - [P1 port specifications](#p1-port-specifications)
 - [Smart Electricity Meters](#smart-electricity-meters)
 - [Sources](#sources)
@@ -36,7 +37,11 @@ In this GitHub repository, we collect public information about various smart met
 | 5.0.2        | 26-02-2016 |                                                                                                                                           | [P1](https://web.archive.org/web/20231220023130/https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf) |                                                                                                                                 |                                                                                                                                 |                                                                                                                                   |     |                                                                                                                                    |
 | 6.0.0        | 17-12-2025 |                                                                                                                                           | [X1](https://www.netbeheernederland.nl/sites/default/files/2025-12/dsmr_6.0.0_x1_companion_standard.pdf) |                                                                                                                                 |                                                                                                                                 |                                                                                                                                   |     |                                                                                                                                    |
 
-DSMR 6.0.0 is a *werkversie* (working draft): its foreword states that the standard is still under development and that a final 1.0 release will be translated into English. The X1 customer interface replaces P1 by a wired Ethernet port (RJ45, at least 100BASE-T) with a REST API (historical data) and a WebSocket (realtime data, including a legacy message that follows the DSMR 5.0.2 P1 structure), secured with TLS 1.3; a USB-C port on the gateway can power devices (500 mA / 5 V). According to [Netbeheer Nederland (2024)](https://www.netbeheernederland.nl/artikelen/uit-net-nl/uit-net-nl42-de-vernieuwde-slimme-meter-vernuft-voor-mens-techniek-en-proces), the first meters of this new generation will be installed from 2027. As of 31-10-2026, no newer X1 version has been published, and the [X1 publication page](https://www.netbeheernederland.nl/publicatie/x1-companion-standard) reports the document as unavailable, although the PDF linked above is still served.
+DSMR 6.0.0 is a *werkversie* (working draft): its foreword states that the standard is still under development and that a final 1.0 release will be translated into English. The X1 customer interface replaces P1 by a wired Ethernet port (RJ45, at least 100BASE-T) with a REST API (historical data) and a WebSocket (realtime data, including a legacy message that follows the DSMR 5.0.2 P1 structure), secured with TLS 1.3; a USB-C port on the gateway can power devices (500 mA / 5 V). According to [Netbeheer Nederland (2024)](https://www.netbeheernederland.nl/artikelen/uit-net-nl/uit-net-nl42-de-vernieuwde-slimme-meter-vernuft-voor-mens-techniek-en-proces), the first meters of this new generation will be installed from 2027. As of 16-12-2026, no newer X1 version or API specification has been published, and the [X1 publication page](https://www.netbeheernederland.nl/publicatie/x1-companion-standard) reports the document as unavailable, although the PDF linked above is still served unchanged.
+
+## DSMR6 and X1
+
+[dsmr6-x1.md](dsmr6-x1.md) brings together what is publicly known about the new DSMR6 generation (*NextGen*) and its X1 customer interface: the ICT specifications of the gateway, including what is still unknown (processor, memory, secure element, cryptography, post-quantum support), the X1 network, access and API specification, the five components and their suppliers, and the timeline towards the planned go-live on 1-7-2027.
 
 ## P1 port specifications
 
@@ -60,7 +65,7 @@ Notes:
 [sources.csv](sources.csv) is a manifest of the sources used to compile the tables: publisher, edition, URL, archive URL, date retrieved and SHA-256 hash.
 
 * We do *not* store copies of sources in this repository, except when the publisher removes earlier versions. The RDI replaces its overview of rejected meters every year under a new URL and the old URLs return 404; we therefore keep copies of all editions we found in [archive/rdi](archive/rdi).
-* The population decisions are contractor reports (DNV, Kiwa) with an *all rights reserved* notice, published by Netbeheer Nederland; we only link to them and extract facts. The population decision for control year 2025 could not be found on netbeheernederland.nl, nor in the Internet Archive (31-10-2026).
+* The population decisions are contractor reports (DNV, Kiwa) with an *all rights reserved* notice, published by Netbeheer Nederland; we only link to them and extract facts. The [population decision for control year 2025](https://www.netbeheernederland.nl/sites/default/files/2026-05/populatiebesluit_kwh_2025_-_final_-_20260320.pdf) (final version 20-03-2026) could not be found on 31-10-2026, but was found on 16-12-2026; it has not yet been parsed into [dsmr-e-meters-populations.csv](dsmr-e-meters-populations.csv).
 * To reproduce the extractions, download the sources to the (git-ignored) folder `downloads/` and run the scripts in [scripts](scripts) (`pip install -r scripts/requirements.txt`).
 
 ## Other related overviews and forums
@@ -95,10 +100,13 @@ Ready:
 * specifications for the P1 port;
 * comprehensive details on over 100 DSMR-standard compliant smart meters in the Netherlands;
 * information on the measurement frequency of DSMR5 meters, distinguishing between second-by-second and 10-second interval measurements;
-* rejected smart meters per grid operator (RDI, 2020-2026) and results of the yearly sample checks of smart meter populations (2017-2024).
+* rejected smart meters per grid operator (RDI, 2020-2026) and results of the yearly sample checks of smart meter populations (2017-2024);
+* public information on DSMR6 and the X1 customer interface, including the gateway's ICT specifications.
 
 To-do:
 
+* parse the population decision for control year 2025;
+* follow new versions of the X1 Companion Standard and the X1 API specification;
 * [get information about a few meters for which we currently only know brand and meter code, nothing more](https://gathering.tweakers.net/forum/list_message/77112824#77112824).  
 
 ## Status
